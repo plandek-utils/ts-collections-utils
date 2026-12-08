@@ -38,7 +38,7 @@
     "@commitlint/cz-commitlint": "^21.2.3",
     "@types/node": "^26.0.0",
     "@vitest/coverage-v8": "5.0.3",
-    "commitizen": "^4.3.1",
+    "commitizen": "^5.1.0",
     "husky": "^9.1.6",
     "inquirer": "^9.3.7",
     "standard-version": "^9.5.0",
